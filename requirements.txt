@@ -1,0 +1,20 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+accelerate==1.12.0
+einops==0.8.1
+einops-exts==0.0.4
+gradio==6.2.0
+librosa==0.11.0
+munch==4.0.0
+numpy==1.26.4
+PyYAML==6.0.3
+scipy==1.15.3
+soundfile==0.13.1
+spaces==0.46.0
+torch==2.2.0+cu121
+torchaudio==2.2.0+cu121
+transformers==4.57.3
+
+git+https://github.com/patriotyk/ukrainian-word-stress.git@d5b37ea0abe9711930d9c3b0b13edec5a0675512
+git+https://github.com/patriotyk/ipa-uk.git@3d9071fc812606da7917338064998a2c79ddf06e
+git+https://github.com/patriotyk/styletts2-inference@105aed29fa1a7698d08d920986890e9bbd03447c
